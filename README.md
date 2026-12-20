@@ -9,10 +9,6 @@
     <img alt="Download for Windows"
          src="https://img.shields.io/badge/Download-Windows%20installer-e8b23f?style=for-the-badge&logo=windows&logoColor=1b1d21&labelColor=1b1d21">
   </a>
-  <a href="https://paypal.me/bludwinder">
-    <img alt="Buy me a coffee"
-         src="https://img.shields.io/badge/Buy%20me%20a%20coffee-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white&labelColor=1b1d21">
-  </a>
 </p>
 
 <p align="center">
