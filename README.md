@@ -85,24 +85,6 @@ Note: The binaries aren't signed, so SmartScreen will complain the first time yo
 
 ---
 
-## Donations (purely optional!)
-
-<p align="center">
-  <a href="https://paypal.me/bludwinder">
-    <img alt="Buy me a coffee on PayPal"
-         src="https://img.shields.io/badge/Buy%20me%20a%20coffee-paypal.me%2Fbludwinder-00457C?style=for-the-badge&logo=paypal&logoColor=white&labelColor=1b1d21">
-  </a>
-</p>
-
-DrawEQ is completely free, and it's staying free. I built it because I wanted it to exist
-and nobody was going to build it for me, and I understand that there are people like me who may also need something like this. 
-
-That said, if you find it truly useful, and you have some money to spare, please do consider donating as that would motivate to better the software. It's completely optional!
-
-Please do report any bugs and crashes you come across. 
-
----
-
 ## Using it
 
 | | What it does |
